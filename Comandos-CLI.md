@@ -11,6 +11,10 @@ El CLI de KevFrame (`php kev`) es tu principal herramienta de desarrollo.
 ### Generadores de Código (`make`)
 
 * `php kev make:controller NombreController`: Crea un nuevo controlador.
+* `php kev make:handler NombreHandler`: Crea una nuevo Handler.
+* `php kev make:interface NombreInterface`: Crea una nueva interfaz.
+* `php kev make:component NombreComponent`: Crea un nuevo componente de vista.
+* `php kev make:view nombre-vista`: Crea un nuevo archivo de vista.
 * `php kev make:model NombreModelo`: Crea un nuevo modelo, introspeccionando la tabla de la base de datos si existe.
 * `php kev make:migration nombre_migracion --table=nombre_tabla`: Crea un nuevo archivo de migración.
 * `php kev make:factory NombreFactory`: Crea una nueva factory para los seeders.
