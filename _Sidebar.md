@@ -19,9 +19,8 @@
 
 ### 💾 Base de Datos
 
-* [**Migraciones y Seeders**](https://github.com/KEVAO18/KevFrame/wiki/Migraciones-y-Seeders)
 * [**El ORM**](https://github.com/KEVAO18/KevFrame/wiki/El-ORM)
-  * [Relaciones del ORM](https://github.com/KEVAO18/KevFrame/wiki/Relaciones-del-ORM)
+* [**Migraciones y Seeders**](https://github.com/KEVAO18/KevFrame/wiki/Migraciones-y-Seeders)
 
 ---
 
