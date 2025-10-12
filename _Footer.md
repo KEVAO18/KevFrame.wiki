@@ -1,1 +1,0 @@
-![banner](https://raw.githubusercontent.com/KEVAO18/KEVAO18/main/banner.png)
