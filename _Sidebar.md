@@ -15,6 +15,7 @@
 
 ### [**El ORM**](https://github.com/KEVAO18/KevFrame/wiki/El-ORM)
 ### [**Migraciones y Seeders**](https://github.com/KEVAO18/KevFrame/wiki/Migraciones-y-Seeders)
+### [**Relaciones del ORM**](https://github.com/KEVAO18/KevFrame/wiki/Relaciones-del-ORM)
 
 ## 🔗 **Enlaces Útiles**
 
