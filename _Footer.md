@@ -1,4 +1,3 @@
----
 <p align="center">
   <small>
     &copy; 2025 KevFrame | Liberado bajo la <a href="https://github.com/KEVAO18/KevFrame/blob/master/LICENSE.md">Licencia MIT</a>
