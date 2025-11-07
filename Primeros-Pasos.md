@@ -10,16 +10,16 @@ Para ejecutar KevFrame, tu entorno necesita cumplir con los siguientes requisito
 
 ## Instalación
 
-1.  **Clona el repositorio:**
+1.  **Inicia un proyecto:**
     ```bash
-    git clone [https://github.com/KEVAO18/KevFrame.git](https://github.com/KEVAO18/KevFrame.git)
-    cd KevFrame
+    composer create-project kevao-frame/kevframe
     ```
 
-2.  **Instala las dependencias:**
-    Usa Composer para instalar todas las dependencias del framework.
+2.  **Inicia el entorno de desarrollo:**
+    Usa npm para iniciar vite y el cli del framework para iniciar el entorno
     ```bash
-    composer install
+    npm run dev
+    php kev serve
     ```
 
 ## Configuración
